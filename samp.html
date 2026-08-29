@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K. Abinaya | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>ABINAYA<span>.</span></h2>
+
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <p class="tag">ECE STUDENT • DEVELOPER • INNOVATOR</p>
+        <h1>Hello, I'm <span>Abinaya</span></h1>
+        <p>
+            I am an Electronics and Communication Engineering student
+            interested in embedded systems, IoT, web development and AI.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <div class="circle">A</div>
+        <h3>Creative Developer</h3>
+        <p>Building ideas into useful digital solutions.</p>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="title">About <span>Me</span></h2>
+
+    <div class="about-box">
+        <div>
+            <h3>Who I Am</h3>
+            <p>
+                I am an Electronics and Communication Engineering student
+                passionate about technology and innovation. I enjoy creating
+                projects using programming, embedded systems, IoT and AI.
+            </p>
+        </div>
+
+        <div class="info">
+            <p><b>Education:</b> B.E. Electronics & Communication Engineering</p>
+            <p><b>Interests:</b> IoT, AI, Embedded Systems, Web Development</p>
+            <p><b>Goal:</b> To develop innovative technology solutions</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <div class="bar"><div style="width:90%"></div></div>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <div class="bar"><div style="width:85%"></div></div>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <div class="bar"><div style="width:75%"></div></div>
+        </div>
+
+        <div class="skill">
+            <h3>Python</h3>
+            <div class="bar"><div style="width:80%"></div></div>
+        </div>
+
+        <div class="skill">
+            <h3>C Programming</h3>
+            <div class="bar"><div style="width:85%"></div></div>
+        </div>
+
+        <div class="skill">
+            <h3>Arduino / IoT</h3>
+            <div class="bar"><div style="width:80%"></div></div>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">My <span>Projects</span></h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <div class="project-number">01</div>
+            <h3>Smart Helmet</h3>
+            <p>
+                Accident detection and safety system using sensors,
+                wireless communication and embedded technology.
+            </p>
+            <span>Arduino</span>
+            <span>IoT</span>
+        </div>
+
+        <div class="project">
+            <div class="project-number">02</div>
+            <h3>ATM Shield</h3>
+            <p>
+                AI-based security concept for detecting helmet/cloth
+                face covering and triggering an alarm with door control.
+            </p>
+            <span>Python</span>
+            <span>AI</span>
+        </div>
+
+        <div class="project">
+            <div class="project-number">03</div>
+            <h3>Smart Classroom</h3>
+            <p>
+                Automation system for controlling classroom lights and
+                fans using sensors and smart control techniques.
+            </p>
+            <span>IoT</span>
+            <span>Automation</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact <span>Me</span></h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <input type="text" id="subject" placeholder="Subject" required>
+
+        <textarea id="message" rows="6"
+            placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+
+        <p id="formMessage"></p>
+
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Abinaya. Designed with HTML, CSS & JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
